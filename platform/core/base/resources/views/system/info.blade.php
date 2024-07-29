@@ -61,8 +61,8 @@
                 ### {{ trans('core/base::system.installed_packages') }}
 
                 @foreach ($packages as $package)
-- {{ $package['name'] }} : {{ $package['version'] }}
-@endforeach
+                - {{ $package['name'] }} : {{ $package['version'] }}
+                @endforeach
             </textarea>
             <x-core::button
                 type="button"
