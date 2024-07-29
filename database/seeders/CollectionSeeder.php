@@ -16,14 +16,14 @@ class CollectionSeeder extends BaseSeeder
         $this->uploadFiles('news');
 
         $taxons = [
-            ['name' => 'AI'],
-            ['name' => 'Cybersecurity'],
-            ['name' => 'Blockchain'],
-            ['name' => '5G'],
-            ['name' => 'AR'],
-            ['name' => 'Green Energy'],
-            ['name' => 'Quantum Computing'],
-            ['name' => 'Big Data'],
+            ['name' => 'Media'],
+            ['name' => 'Shopping'],
+            ['name' => 'News'],
+            ['name' => 'Tech'],
+            ['name' => 'Sport'],
+            ['name' => 'Game'],
+            ['name' => 'Finance'],
+            ['name' => 'Car'],
         ];
 
         $this->createCollectionTaxons($taxons);
@@ -115,7 +115,7 @@ class CollectionSeeder extends BaseSeeder
 
         foreach ($subjects as $index => &$item) {
             $item['content'] =
-                Html::tag('p', $faker->realText(500)) .
+                Html::tag('p', $faker->realText(100)) .
                 Html::tag(
                     'p',
                     Html::image(
@@ -126,7 +126,7 @@ class CollectionSeeder extends BaseSeeder
                         ->toHtml(),
                     ['class' => 'text-center']
                 ) .
-                Html::tag('p', $faker->realText(500));
+                Html::tag('p', $faker->realText(100));
             $item['website'] = 'http://localhost.dev';
             $item['is_featured'] = $index < 6;
             $item['image'] = $this->filePath('news/' . ($index + 1) . '.jpg');
