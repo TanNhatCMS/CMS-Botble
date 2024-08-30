@@ -50,9 +50,3 @@
         {!! $subjects->withQueryString()->links() !!}
     </div>
 @endif
-
-<style>
-    .section.grid-template {
-        background-color: #ecf0f1;
-    }
-</style>
