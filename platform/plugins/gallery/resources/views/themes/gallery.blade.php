@@ -11,8 +11,8 @@
 <section class="section pt-50 pb-100">
     <div class="container">
         <div class="page-content">
-            <article class="post post--single">
-                <div class="post__content">
+            <article class="gallery gallery--single">
+                <div class="gallery__content">
                     <p>
                         {{ $gallery->description }}
                     </p>

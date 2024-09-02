@@ -5,7 +5,7 @@
 @endphp
 
 @if ($subjects->isNotEmpty())
-    <div class="taxons subject-list grid grid-cols-1 sm:grid-cols-3 gap-4">
+    <div class="taxons subject-list grid grid-cols-2 sm:grid-cols-4 gap-4">
         @foreach ($subjects->loadMissing('author') as $subject)
             <article class="subject subject__horizontal mb-40 clearfix">
                 <div class="subject__thumbnail">

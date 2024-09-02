@@ -3,7 +3,7 @@
         <div class="col-lg-3 col-md-3 col-sm-6 col-12">
             <div class="widget widget--transparent widget__footer">
             @else
-                <div class="widget widget__recent-subject">
+            <div class="widget widget__recent-subject">
     @endif
     @if ($config['name'])
         <div class="widget__header">

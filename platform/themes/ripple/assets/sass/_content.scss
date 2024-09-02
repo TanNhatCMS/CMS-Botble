@@ -2152,27 +2152,25 @@
  */
 .collection {
     position: relative;
+}
 
-    &.collection--list {
-        article.subject {
-            outline: 1px solid transparent;
+.subject--list {
+    article.subject {
+        outline: 1px solid transparent;
 
-            &:hover {
-                outline: 1px solid var(--color-1st);
-            }
+        &:hover {
+            outline: 1px solid var(--color-1st);
+        }
 
-            .subject__thumbnail {
-                .subject__meta {
-                    position: absolute;
-                    bottom: 1rem;
-                    left: 1rem;
-                    color: var(--color-1st);
-                }
+        .subject__thumbnail {
+            .subject__meta {
+                position: absolute;
+                bottom: 1rem;
+                left: 1rem;
+                color: var(--color-1st);
             }
         }
     }
-
-    .collection__content {}
 }
 
 .subject {

@@ -1,9 +1,9 @@
 @if ($tags->isNotEmpty())
     @if ($sidebar == 'footer_sidebar')
         <div class="col-lg-3 col-md-3 col-sm-6 col-12">
-            <div class="widget widget--transparent widget__footer widget__tags widget__tags--transparent">
+            <div class="widget widget__tags widget--transparent widget__tags--transparent widget__footer">
             @else
-                <div class="widget widget__tags widget--transparent widget__tags--transparent">
+            <div class="widget widget__tags widget--transparent widget__tags--transparent">
     @endif
     @if ($config['name'])
         <div class="widget__header">
@@ -13,10 +13,7 @@
     <div class="widget__content">
         <p>
             @foreach ($tags as $tag)
-                <a
-                    href="{{ $tag->url }}"
-                    class="tag-link"
-                >{{ $tag->name }}</a>
+                <a href="{{ $tag->url }}" class="tag-link">{{ $tag->name }}</a>
             @endforeach
         </p>
     </div>

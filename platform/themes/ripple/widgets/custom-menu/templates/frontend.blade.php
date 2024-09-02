@@ -2,7 +2,7 @@
     <div class="col-lg-3 col-md-3 col-sm-6 col-12">
         <aside class="widget widget--transparent widget__footer">
         @else
-            <aside class="widget widget--transparent">
+        <aside class="widget widget--transparent">
 @endif
 @if ($config['name'])
     <div class="widget__header">
