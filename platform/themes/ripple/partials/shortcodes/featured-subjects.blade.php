@@ -7,12 +7,13 @@
                         <div class="subject-group__left">
                             <article class="subject subject__inside subject__inside--feature">
                                 <div class="subject__thumbnail">
-                                    {{ RvMedia::image($subject->image, $subject->name, 'featured', attributes: ['loading' => 'eager']) }}
                                     <a
                                         class="subject__overlay"
                                         href="{{ $subject->url }}"
                                         title="{{ $subject->name }}"
-                                    ></a>
+                                    >
+                                        {{ RvMedia::image($subject->image, $subject->name, 'featured', attributes: ['loading' => 'eager']) }}
+                                    </a>
                                 </div>
                                 <header class="subject__header">
                                     <h3 class="subject__title text-truncate"><a
@@ -28,12 +29,13 @@
                             <div class="subject-group__item">
                                 <article class="subject subject__inside subject__inside--feature subject__inside--feature-small">
                                     <div class="subject__thumbnail">
-                                        {{ RvMedia::image($subject->image, $subject->name, 'medium', attributes: ['loading' => 'eager']) }}
                                         <a
                                             class="subject__overlay"
                                             href="{{ $subject->url }}"
                                             title="{{ $subject->name }}"
-                                        ></a>
+                                        >
+                                            {{ RvMedia::image($subject->image, $subject->name, 'medium', attributes: ['loading' => 'eager']) }}
+                                        </a>
                                     </div>
                                     <header class="subject__header">
                                         <h3 class="subject__title text-truncate"><a

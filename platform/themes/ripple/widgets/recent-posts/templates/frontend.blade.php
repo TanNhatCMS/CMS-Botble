@@ -23,12 +23,13 @@
                     @else
                         <article class="post post__widget clearfix">
                             <div class="post__thumbnail">
-                                {{ RvMedia::image($post->image, $post->name, 'thumb') }}
                                 <a
                                     href="{{ $post->url }}"
                                     title="{{ $post->name }}"
                                     class="post__overlay"
-                                ></a>
+                                >
+                                    {{ RvMedia::image($post->image, $post->name, 'thumb') }}
+                                </a>
                             </div>
                             <header class="post__header">
                                 <h4 class="post__title text-truncate-2"><a

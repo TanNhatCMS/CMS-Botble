@@ -7,12 +7,13 @@
                         <div class="post-group__left">
                             <article class="post post__inside post__inside--feature">
                                 <div class="post__thumbnail">
-                                    {{ RvMedia::image($post->image, $post->name, 'featured', attributes: ['loading' => 'eager']) }}
                                     <a
                                         class="post__overlay"
                                         href="{{ $post->url }}"
                                         title="{{ $post->name }}"
-                                    ></a>
+                                    >
+                                        {{ RvMedia::image($post->image, $post->name, 'featured', attributes: ['loading' => 'eager']) }}
+                                    </a>
                                 </div>
                                 <header class="post__header">
                                     <h3 class="post__title text-truncate"><a
@@ -28,12 +29,13 @@
                             <div class="post-group__item">
                                 <article class="post post__inside post__inside--feature post__inside--feature-small">
                                     <div class="post__thumbnail">
-                                        {{ RvMedia::image($post->image, $post->name, 'medium', attributes: ['loading' => 'eager']) }}
                                         <a
                                             class="post__overlay"
                                             href="{{ $post->url }}"
                                             title="{{ $post->name }}"
-                                        ></a>
+                                        >
+                                            {{ RvMedia::image($post->image, $post->name, 'medium', attributes: ['loading' => 'eager']) }}
+                                        </a>
                                     </div>
                                     <header class="post__header">
                                         <h3 class="post__title text-truncate">

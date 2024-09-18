@@ -45,8 +45,10 @@
                         <div class="post__relate-group @if ($loop->last) post__relate-group--right text-end @else text-start @endif">
                             <h4 class="relate__title">@if ($loop->first) {{ __('Previous Post') }} @else {{ __('Next Post') }} @endif</h4>
                             <article class="post post--related">
-                                <div class="post__thumbnail"><a href="{{ $relatedItem->url }}" title="{{ $relatedItem->name }}" class="post__overlay"></a>
-                                    {{ RvMedia::image($relatedItem->image, $relatedItem->name, 'thumb') }}
+                                <div class="post__thumbnail">
+                                    <a href="{{ $relatedItem->url }}" title="{{ $relatedItem->name }}" class="post__overlay">
+                                        {{ RvMedia::image($relatedItem->image, $relatedItem->name, 'thumb') }}
+                                    </a>
                                 </div>
                                 <header class="post__header">
                                     <p><a href="{{ $relatedItem->url }}" class="post__title"> {{ $relatedItem->name }}</a></p>

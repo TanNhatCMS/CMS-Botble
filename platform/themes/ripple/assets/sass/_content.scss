@@ -2154,7 +2154,7 @@
     position: relative;
 }
 
-.subject--list {
+.subject-list {
     article.subject {
         outline: 1px solid transparent;
 
@@ -2162,11 +2162,81 @@
             outline: 1px solid var(--color-1st);
         }
 
-        .subject__thumbnail {
+        &.subject__horizontal {
+            display: block;
+            background-color: #fff;
+            -webkit-box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+            -moz-box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+            box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+    
+            & > .subject__overlay {
+                display: flex;
+                align-items: center;
+                padding: 0.5rem;
+            }
+    
+            .subject__thumbnail {
+                position: relative;
+                width: 30%;
+            }
+    
+            .subject__content-wrap {
+                flex: 1;
+                width: calc(70% - 1rem);
+                margin-left: 1rem;
+    
+                .subject__header {
+                    position: relative;
+    
+                    .subject__title {
+                        font-size: 14px;
+                        margin-bottom: 10px;
+    
+                        &:hover {
+                            color: $color-1st;
+                        }
+                    }
+    
+                    .subject__meta {
+                        margin-bottom: 10px;
+    
+                        .subject-taxon,
+                        .created_at,
+                        .subject-author {
+                            color: $color-1st;
+                            margin-right: 16px;
+    
+                            svg {
+                                margin-right: 4px;
+                            }
+    
+                            a {
+                                color: #666;
+                                font-size: 12px;
+                                font-weight: 400;
+                                letter-spacing: .02em;
+    
+                                &:hover {
+                                    color: $color-1st
+                                }
+                            }
+                        }
+                    }
+                }
+    
+                .subject__content {
+                    margin-bottom: 15px;
+    
+                    p {
+                        color: #666;
+                        font-size: 13px;
+                        letter-spacing: .05em;
+                        line-height: 1.5em;
+                    }
+                }
+            }
+
             .subject__meta {
-                position: absolute;
-                bottom: 1rem;
-                left: 1rem;
                 color: var(--color-1st);
             }
         }
@@ -2175,70 +2245,6 @@
 
 .subject {
     position: relative;
-
-    &.subject__horizontal {
-        background-color: #fff;
-        -webkit-box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
-        -moz-box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
-        box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
-
-        .subject__thumbnail {
-            position: relative;
-        }
-
-        .subject__content-wrap {
-            padding: 16px 20px;
-
-            .subject__header {
-                position: relative;
-
-                .subject__title {
-                    margin-bottom: 10px;
-
-                    &:hover {
-                        color: $color-1st;
-                    }
-                }
-
-                .subject__meta {
-                    margin-bottom: 10px;
-
-                    .subject-taxon,
-                    .created_at,
-                    .subject-author {
-                        color: $color-1st;
-                        margin-right: 16px;
-
-                        svg {
-                            margin-right: 4px;
-                        }
-
-                        a {
-                            color: #666;
-                            font-size: 12px;
-                            font-weight: 400;
-                            letter-spacing: .02em;
-
-                            &:hover {
-                                color: $color-1st
-                            }
-                        }
-                    }
-                }
-            }
-
-            .subject__content {
-                margin-bottom: 15px;
-
-                p {
-                    color: #666;
-                    font-size: 13px;
-                    letter-spacing: .05em;
-                    line-height: 1.5em;
-                }
-            }
-        }
-    }
 
     &.subject--single {
         .subject__thumbnail {

@@ -53,8 +53,9 @@
                             <h4 class="relate__title">@if ($loop->first) {{ __('Previous Subject') }} @else {{ __('Next Subject') }} @endif</h4>
                             <div class="subject subject--related">
                                 <div class="subject__thumbnail">
-                                    <a href="{{ $relatedItem->url }}" title="{{ $relatedItem->name }}" class="subject__overlay"></a>
-                                    {{ RvMedia::image($relatedItem->image, $relatedItem->name, 'thumb') }}
+                                    <a href="{{ $relatedItem->url }}" title="{{ $relatedItem->name }}" class="subject__overlay">
+                                        {{ RvMedia::image($relatedItem->image, $relatedItem->name, 'thumb') }}
+                                    </a>
                                 </div>
                                 <div class="subject__header">
                                     <p><a href="{{ $relatedItem->url }}" class="subject__title"> {{ $relatedItem->name }}</a></p>

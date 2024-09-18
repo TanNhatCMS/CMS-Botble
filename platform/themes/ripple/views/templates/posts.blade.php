@@ -4,12 +4,13 @@
             @foreach ($posts as $post)
                 <article class="post post__horizontal mb-40 clearfix">
                     <div class="post__thumbnail">
-                        {{ RvMedia::image($post->image, $post->name, 'medium') }}
                         <a
                             class="post__overlay"
                             href="{{ $post->url }}"
                             title="{{ $post->name }}"
-                        ></a>
+                        >
+                            {{ RvMedia::image($post->image, $post->name, 'medium') }}
+                        </a>
                     </div>
                     <div class="post__content-wrap">
                         <header class="post__header">

@@ -6,8 +6,9 @@
         @foreach ($posts->loadMissing('author') as $post)
             <article class="post post__horizontal mb-40 clearfix">
                 <div class="post__thumbnail">
-                    {{ RvMedia::image($post->image, $post->name, 'medium') }}
-                    <a href="{{ $post->url }}" title="{{ $post->name }}" class="post__overlay"></a>
+                    <a href="{{ $post->url }}" title="{{ $post->name }}" class="post__overlay">
+                        {{ RvMedia::image($post->image, $post->name, 'medium') }}
+                    </a>
                 </div>
                 <div class="post__content-wrap">
                     <header class="post__header">
